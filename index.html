@@ -181,6 +181,8 @@ section { padding: 96px 48px; }
 .platform-name { font-weight: 600; font-size: 0.95rem; margin: 10px 0 4px; }
 .platform-detail { font-family: var(--mono); font-size: 0.72rem; color: var(--mid); }
 .platform-icon { font-size: 2rem; }
+.platform-use { font-size: 0.8rem; color: var(--mid); margin-top: 6px; line-height: 1.35; }
+.platform-note { color: var(--mid); font-size: 0.9rem; margin-top: 12px; }
 .cta-section {
   background: linear-gradient(135deg, #1a0a00 0%, #0d1f1a 100%);
   text-align: center; padding: 120px 48px;
@@ -522,41 +524,49 @@ footer a:hover { color: var(--gold); }
 <section class="platform-section">
   <div class="section-kicker">Find the Work</div>
   <h2 class="section-title">Across every developer platform</h2>
+  <p class="platform-note">Same person, two handles: <code>gabrielmahia</code> on GitHub and Dev.to, <code>gmahia</code> on Hugging Face, PyPI and Kaggle.</p>
   <div class="platform-grid">
-    <a href="https://github.com/gabrielmahia" target="_blank" class="platform-card">
-      <div class="platform-icon">🐙</div>
+    <a href="https://github.com/gabrielmahia" target="_blank" rel="noopener" class="platform-card">
+      <div class="platform-icon" aria-hidden="true">🐙</div>
       <div class="platform-name">GitHub</div>
       <div class="platform-detail">@gabrielmahia</div>
+      <div class="platform-use">Source for every tool</div>
     </a>
-    <a href="https://huggingface.co/gmahia" target="_blank" class="platform-card">
-      <div class="platform-icon">🤗</div>
-      <div class="platform-name">HuggingFace</div>
+    <a href="https://huggingface.co/gmahia" target="_blank" rel="noopener" class="platform-card">
+      <div class="platform-icon" aria-hidden="true">🤗</div>
+      <div class="platform-name">Hugging Face</div>
       <div class="platform-detail">@gmahia</div>
+      <div class="platform-use">Datasets and the Kipimo leaderboard</div>
     </a>
-    <a href="https://pypi.org/user/gmahia" target="_blank" class="platform-card">
-      <div class="platform-icon">📦</div>
+    <a href="https://pypi.org/user/gmahia" target="_blank" rel="noopener" class="platform-card">
+      <div class="platform-icon" aria-hidden="true">📦</div>
       <div class="platform-name">PyPI</div>
       <div class="platform-detail">gmahia</div>
+      <div class="platform-use">pip install mpesa-mcp</div>
     </a>
-    <a href="https://www.kaggle.com/gmahia" target="_blank" class="platform-card">
-      <div class="platform-icon">📊</div>
+    <a href="https://www.kaggle.com/gmahia" target="_blank" rel="noopener" class="platform-card">
+      <div class="platform-icon" aria-hidden="true">📊</div>
       <div class="platform-name">Kaggle</div>
       <div class="platform-detail">@gmahia</div>
+      <div class="platform-use">Swahili agent-task benchmark</div>
     </a>
-    <a href="https://dev.to/gabrielmahia" target="_blank" class="platform-card">
-      <div class="platform-icon">📝</div>
+    <a href="https://dev.to/gabrielmahia" target="_blank" rel="noopener" class="platform-card">
+      <div class="platform-icon" aria-hidden="true">📝</div>
       <div class="platform-name">Dev.to</div>
       <div class="platform-detail">@gabrielmahia</div>
+      <div class="platform-use">Build notes and write-ups</div>
     </a>
-    <a href="https://glama.ai/mcp/servers?query=author%3Agabrielmahia" target="_blank" class="platform-card">
-      <div class="platform-icon">⚡</div>
+    <a href="https://glama.ai/mcp/servers?query=author%3Agabrielmahia" target="_blank" rel="noopener" class="platform-card">
+      <div class="platform-icon" aria-hidden="true">⚡</div>
       <div class="platform-name">Glama</div>
       <div class="platform-detail">30+ servers</div>
+      <div class="platform-use">MCP directory listings</div>
     </a>
-<a href="https://registry.modelcontextprotocol.io/?search=io.github.gabrielmahia" target="_blank" class="platform-card">
-      <div class="platform-icon">🧭</div>
+    <a href="https://registry.modelcontextprotocol.io/?search=io.github.gabrielmahia" target="_blank" rel="noopener" class="platform-card">
+      <div class="platform-icon" aria-hidden="true">🧭</div>
       <div class="platform-name">MCP Registry</div>
       <div class="platform-detail">30+ servers</div>
+      <div class="platform-use">Official MCP server registry</div>
     </a>
   </div>
 </section>
